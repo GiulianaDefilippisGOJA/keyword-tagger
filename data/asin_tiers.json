@@ -1,0 +1,4037 @@
+{
+  "generated_from": "data.xlsx",
+  "generated_at": "2026-02-19",
+  "ranking_metric": "Actual CM (Contribution Margin)",
+  "tier_rules": {
+    "HERO": "profit_rank <= 10",
+    "CORE": "profit_rank <= 50",
+    "NON_CORE": "profit_rank > 50"
+  },
+  "total_asins": 503,
+  "asins": [
+    {
+      "asin": "B01E4LWBLQ",
+      "profit_rank": 1,
+      "tier": "HERO",
+      "short_title": "Hand Casting Kit Couples",
+      "goja_label": "AAP",
+      "actual_cm": 289142.43
+    },
+    {
+      "asin": "B00S93EQUK",
+      "profit_rank": 2,
+      "tier": "HERO",
+      "short_title": "Red Thermometer",
+      "goja_label": "AAP",
+      "actual_cm": 252360.27
+    },
+    {
+      "asin": "B0050R67U0",
+      "profit_rank": 3,
+      "tier": "HERO",
+      "short_title": "MF 6pk",
+      "goja_label": "AAP",
+      "actual_cm": 94740.72
+    },
+    {
+      "asin": "B07HRYCWQZ",
+      "profit_rank": 4,
+      "tier": "HERO",
+      "short_title": "Callus Remover Gel 6oz",
+      "goja_label": "AAP",
+      "actual_cm": 83443.05
+    },
+    {
+      "asin": "B09TTPBQD8",
+      "profit_rank": 5,
+      "tier": "HERO",
+      "short_title": "Foot File and 6oz Callus Remover",
+      "goja_label": "AAP",
+      "actual_cm": 56531.14
+    },
+    {
+      "asin": "B07SMZKXQS",
+      "profit_rank": 6,
+      "tier": "HERO",
+      "short_title": "King Mattress Bag",
+      "goja_label": "AAP",
+      "actual_cm": 38679.36
+    },
+    {
+      "asin": "B0DGYR71X1",
+      "profit_rank": 7,
+      "tier": "HERO",
+      "short_title": "Roll-On Beauty",
+      "goja_label": "VIT",
+      "actual_cm": 33408.83
+    },
+    {
+      "asin": "B0B3SHRZK7",
+      "profit_rank": 8,
+      "tier": "HERO",
+      "short_title": "Gel Socks Large, Turquoise",
+      "goja_label": "VIT",
+      "actual_cm": 32514.18
+    },
+    {
+      "asin": "B0043WJRRS",
+      "profit_rank": 9,
+      "tier": "HERO",
+      "short_title": "MF 30pk",
+      "goja_label": "AAP",
+      "actual_cm": 31827.39
+    },
+    {
+      "asin": "B09CWY4RF5",
+      "profit_rank": 10,
+      "tier": "HERO",
+      "short_title": "Gel Socks Regular, Turquoise",
+      "goja_label": "VIT",
+      "actual_cm": 29357.38
+    },
+    {
+      "asin": "B07JG459R7",
+      "profit_rank": 11,
+      "tier": "CORE",
+      "short_title": "Queen Mattress Bag",
+      "goja_label": "AAP",
+      "actual_cm": 28390.46
+    },
+    {
+      "asin": "B0050R66X8",
+      "profit_rank": 12,
+      "tier": "CORE",
+      "short_title": "MF XLpk",
+      "goja_label": "VIT",
+      "actual_cm": 25771.95
+    },
+    {
+      "asin": "B07JDWTDPB",
+      "profit_rank": 13,
+      "tier": "CORE",
+      "short_title": "Roll-on Calm",
+      "goja_label": "VIT",
+      "actual_cm": 24578.63
+    },
+    {
+      "asin": "B07JDX322C",
+      "profit_rank": 14,
+      "tier": "CORE",
+      "short_title": "Roll-on Peppermint",
+      "goja_label": "VIT",
+      "actual_cm": 24321.7
+    },
+    {
+      "asin": "B0DPLBNZNG",
+      "profit_rank": 15,
+      "tier": "CORE",
+      "short_title": "Baby Casting 2 Pack (One Hand + One Foot)",
+      "goja_label": "VIT",
+      "actual_cm": 22997.55
+    },
+    {
+      "asin": "B0DPLC5XF1",
+      "profit_rank": 16,
+      "tier": "CORE",
+      "short_title": "Baby Casting 4 Pack (Two Hands + Two Feets)",
+      "goja_label": "VIT",
+      "actual_cm": 22604.09
+    },
+    {
+      "asin": "B08JW7JB7W",
+      "profit_rank": 17,
+      "tier": "CORE",
+      "short_title": "2oz Organic Tea Tree",
+      "goja_label": "VIT",
+      "actual_cm": 19568.95
+    },
+    {
+      "asin": "B01NA77CNO",
+      "profit_rank": 18,
+      "tier": "CORE",
+      "short_title": "Hand Casting Kit XL",
+      "goja_label": "AAP",
+      "actual_cm": 18490.27
+    },
+    {
+      "asin": "B014GPPHHA",
+      "profit_rank": 19,
+      "tier": "CORE",
+      "short_title": "Dash Duster",
+      "goja_label": "REG",
+      "actual_cm": 16939.87
+    },
+    {
+      "asin": "B08L6ZCDQ7",
+      "profit_rank": 20,
+      "tier": "CORE",
+      "short_title": "Roll-On Frankincense",
+      "goja_label": "REG",
+      "actual_cm": 16684.44
+    },
+    {
+      "asin": "B07JGH9JNF",
+      "profit_rank": 21,
+      "tier": "CORE",
+      "short_title": "Roll-on Lavender",
+      "goja_label": "VIT",
+      "actual_cm": 15208.57
+    },
+    {
+      "asin": "B0F9NL4LGL",
+      "profit_rank": 22,
+      "tier": "CORE",
+      "short_title": "Roll-on Head Bliss",
+      "goja_label": "REG",
+      "actual_cm": 14624.31
+    },
+    {
+      "asin": "B0043XZEEC",
+      "profit_rank": 23,
+      "tier": "CORE",
+      "short_title": "MF 2pk",
+      "goja_label": "AAP",
+      "actual_cm": 14096.34
+    },
+    {
+      "asin": "B07V1P56G5",
+      "profit_rank": 24,
+      "tier": "CORE",
+      "short_title": "Full Mattress Bag",
+      "goja_label": "AAP",
+      "actual_cm": 13158.09
+    },
+    {
+      "asin": "B0050R68LS",
+      "profit_rank": 25,
+      "tier": "CORE",
+      "short_title": "MF 13pk",
+      "goja_label": "AAP",
+      "actual_cm": 11384.56
+    },
+    {
+      "asin": "B07JGFWKV5",
+      "profit_rank": 26,
+      "tier": "CORE",
+      "short_title": "Roll-on Dream",
+      "goja_label": "REG",
+      "actual_cm": 11081.86
+    },
+    {
+      "asin": "B08V54RH64",
+      "profit_rank": 27,
+      "tier": "CORE",
+      "short_title": "Tamron 17-70 Sony E",
+      "goja_label": "REG",
+      "actual_cm": 11048.86
+    },
+    {
+      "asin": "B07ZQP5QG7",
+      "profit_rank": 28,
+      "tier": "CORE",
+      "short_title": "Bungee Cargo Net 4x6",
+      "goja_label": "VIT",
+      "actual_cm": 10515.13
+    },
+    {
+      "asin": "B07V3T15D3",
+      "profit_rank": 29,
+      "tier": "CORE",
+      "short_title": "Twin XL Mattress Bag",
+      "goja_label": "AAP",
+      "actual_cm": 8894.82
+    },
+    {
+      "asin": "B0098QH2BC",
+      "profit_rank": 30,
+      "tier": "CORE",
+      "short_title": "AP CK Purple Bottle",
+      "goja_label": "REG",
+      "actual_cm": 8102.09
+    },
+    {
+      "asin": "B07MS1LV74",
+      "profit_rank": 31,
+      "tier": "CORE",
+      "short_title": "AP Hand Strap",
+      "goja_label": "REG",
+      "actual_cm": 8084.28
+    },
+    {
+      "asin": "B07V58NCRV",
+      "profit_rank": 32,
+      "tier": "CORE",
+      "short_title": "Twin Mattress Bag",
+      "goja_label": "AAP",
+      "actual_cm": 8026.7
+    },
+    {
+      "asin": "B085HDSS9L",
+      "profit_rank": 33,
+      "tier": "CORE",
+      "short_title": "Cali King Mattress Bag",
+      "goja_label": "AAP",
+      "actual_cm": 7349.95
+    },
+    {
+      "asin": "B0FDHK7T2K",
+      "profit_rank": 34,
+      "tier": "CORE",
+      "short_title": "Sigma 17-40 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 6510.73
+    },
+    {
+      "asin": "B08PFNNKCC",
+      "profit_rank": 35,
+      "tier": "CORE",
+      "short_title": "Tamron 17-70 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 6182.0
+    },
+    {
+      "asin": "B0CKJ81D1D",
+      "profit_rank": 36,
+      "tier": "CORE",
+      "short_title": "New Bronco Sunshade",
+      "goja_label": "VIT",
+      "actual_cm": 6111.71
+    },
+    {
+      "asin": "B07JGHC7JF",
+      "profit_rank": 37,
+      "tier": "CORE",
+      "short_title": "Roll-On Tea Tree",
+      "goja_label": "REG",
+      "actual_cm": 5446.28
+    },
+    {
+      "asin": "B007PULSRM",
+      "profit_rank": 38,
+      "tier": "CORE",
+      "short_title": "Alginate Powder 1 lb",
+      "goja_label": "REG",
+      "actual_cm": 5094.84
+    },
+    {
+      "asin": "B01JQQCTQQ",
+      "profit_rank": 39,
+      "tier": "CORE",
+      "short_title": "AP CK FF Swabs",
+      "goja_label": "REG",
+      "actual_cm": 4580.8
+    },
+    {
+      "asin": "B09J746BHB",
+      "profit_rank": 40,
+      "tier": "CORE",
+      "short_title": "Meat Claws",
+      "goja_label": "VIT",
+      "actual_cm": 4036.47
+    },
+    {
+      "asin": "B0888QRJFV",
+      "profit_rank": 41,
+      "tier": "CORE",
+      "short_title": "Card Holder Harp Gold 16pk",
+      "goja_label": "REG",
+      "actual_cm": 3915.11
+    },
+    {
+      "asin": "B08JVMK9VD",
+      "profit_rank": 42,
+      "tier": "CORE",
+      "short_title": "2oz Oregano",
+      "goja_label": "REG",
+      "actual_cm": 3904.92
+    },
+    {
+      "asin": "B00IV2JE1A",
+      "profit_rank": 43,
+      "tier": "CORE",
+      "short_title": "AP 58mm Tulip Lens Hood",
+      "goja_label": "REG",
+      "actual_cm": 3786.95
+    },
+    {
+      "asin": "B09HY42XV5",
+      "profit_rank": 44,
+      "tier": "CORE",
+      "short_title": "Tamron 28-75 G2 Sony E",
+      "goja_label": "REG",
+      "actual_cm": 3584.92
+    },
+    {
+      "asin": "B07JW9KW9X",
+      "profit_rank": 45,
+      "tier": "CORE",
+      "short_title": "Roll-on Breathe",
+      "goja_label": "REG",
+      "actual_cm": 3328.32
+    },
+    {
+      "asin": "B00NE5IF3W",
+      "profit_rank": 46,
+      "tier": "CORE",
+      "short_title": "Grilling Tool Set 4pk",
+      "goja_label": "VIT",
+      "actual_cm": 3283.99
+    },
+    {
+      "asin": "B011MT6N7Q",
+      "profit_rank": 47,
+      "tier": "CORE",
+      "short_title": "Alginate Powder 3 lb",
+      "goja_label": "REG",
+      "actual_cm": 3041.83
+    },
+    {
+      "asin": "B0FDH4RZN5",
+      "profit_rank": 48,
+      "tier": "CORE",
+      "short_title": "Sigma 17-40 Fujifilm X*",
+      "goja_label": "REG",
+      "actual_cm": 3039.99
+    },
+    {
+      "asin": "B0047YRKK8",
+      "profit_rank": 49,
+      "tier": "CORE",
+      "short_title": "AP 58mm 0.43X Lens",
+      "goja_label": "REG",
+      "actual_cm": 2960.48
+    },
+    {
+      "asin": "B09JVBB36L",
+      "profit_rank": 50,
+      "tier": "CORE",
+      "short_title": "Sigma 18-50 Sony E*",
+      "goja_label": "VIT",
+      "actual_cm": 2623.85
+    },
+    {
+      "asin": "B0D49V35GV",
+      "profit_rank": 51,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 24-70 II Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 2621.07
+    },
+    {
+      "asin": "B0CPKNT6JL",
+      "profit_rank": 52,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 70-200 DN Sony E",
+      "goja_label": "REG",
+      "actual_cm": 2573.7
+    },
+    {
+      "asin": "B09881Q9DT",
+      "profit_rank": 53,
+      "tier": "NON_CORE",
+      "short_title": "28 PCK",
+      "goja_label": "REG",
+      "actual_cm": 2373.99
+    },
+    {
+      "asin": "B0FDH65ZJD",
+      "profit_rank": 54,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 17-40 Canon RF*",
+      "goja_label": "REG",
+      "actual_cm": 2359.99
+    },
+    {
+      "asin": "B0D4ZM7GWQ",
+      "profit_rank": 55,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 24-70 II Sony E",
+      "goja_label": "REG",
+      "actual_cm": 2326.54
+    },
+    {
+      "asin": "B01K2MTVPA",
+      "profit_rank": 56,
+      "tier": "NON_CORE",
+      "short_title": "Classic 6oz Plastic 5 pc",
+      "goja_label": "REG",
+      "actual_cm": 2314.28
+    },
+    {
+      "asin": "B01916633G",
+      "profit_rank": 57,
+      "tier": "NON_CORE",
+      "short_title": "Classic 6oz Glass 2 pc",
+      "goja_label": "REG",
+      "actual_cm": 2260.77
+    },
+    {
+      "asin": "B07GBGD7JT",
+      "profit_rank": 58,
+      "tier": "NON_CORE",
+      "short_title": "MF Glasses Pouch 4pk",
+      "goja_label": "REG",
+      "actual_cm": 2239.37
+    },
+    {
+      "asin": "B01FWNEUIM",
+      "profit_rank": 59,
+      "tier": "NON_CORE",
+      "short_title": "AP CK APS-C Swabs",
+      "goja_label": "REG",
+      "actual_cm": 2158.56
+    },
+    {
+      "asin": "B004AH10K8",
+      "profit_rank": 60,
+      "tier": "NON_CORE",
+      "short_title": "AP Prof Rain Cover",
+      "goja_label": "REG",
+      "actual_cm": 2122.06
+    },
+    {
+      "asin": "B09BDCFLS6",
+      "profit_rank": 61,
+      "tier": "NON_CORE",
+      "short_title": "AP Laptop Cleaning Kit",
+      "goja_label": "REG",
+      "actual_cm": 2068.57
+    },
+    {
+      "asin": "B09KJ8VYRQ",
+      "profit_rank": 62,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 18-50 Sony E",
+      "goja_label": "REG",
+      "actual_cm": 2068.41
+    },
+    {
+      "asin": "B09881GBRP",
+      "profit_rank": 63,
+      "tier": "NON_CORE",
+      "short_title": "3 PCK POT - ARRNGD",
+      "goja_label": "REG",
+      "actual_cm": 2060.65
+    },
+    {
+      "asin": "B0058I7CVE",
+      "profit_rank": 64,
+      "tier": "NON_CORE",
+      "short_title": "AP 5pk Cap Keeper",
+      "goja_label": "POT",
+      "actual_cm": 2043.87
+    },
+    {
+      "asin": "B08FSD3Q3N",
+      "profit_rank": 65,
+      "tier": "NON_CORE",
+      "short_title": "2oz Breathe",
+      "goja_label": "REG",
+      "actual_cm": 2031.55
+    },
+    {
+      "asin": "B008YFXNE8",
+      "profit_rank": 66,
+      "tier": "NON_CORE",
+      "short_title": "AP 58mm 0.35X Lens",
+      "goja_label": "REG",
+      "actual_cm": 1955.06
+    },
+    {
+      "asin": "B01N3UG5XC",
+      "profit_rank": 67,
+      "tier": "NON_CORE",
+      "short_title": "Baby Imprint Kit Ornament",
+      "goja_label": "REG",
+      "actual_cm": 1773.25
+    },
+    {
+      "asin": "B097S5LL25",
+      "profit_rank": 68,
+      "tier": "NON_CORE",
+      "short_title": "MOSS - 6 PCK",
+      "goja_label": "REG",
+      "actual_cm": 1769.9
+    },
+    {
+      "asin": "B09HMVJL47",
+      "profit_rank": 69,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 28-75 G2 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 1751.93
+    },
+    {
+      "asin": "B09881Z57R",
+      "profit_rank": 70,
+      "tier": "NON_CORE",
+      "short_title": "200 PSI Flexi Digital Tire Gauge",
+      "goja_label": "LIQ",
+      "actual_cm": 1747.17
+    },
+    {
+      "asin": "B00I937QEI",
+      "profit_rank": 71,
+      "tier": "NON_CORE",
+      "short_title": "Garlic Press",
+      "goja_label": "REG",
+      "actual_cm": 1570.35
+    },
+    {
+      "asin": "B07LCX6MQH",
+      "profit_rank": 72,
+      "tier": "NON_CORE",
+      "short_title": "Card Holder 12in Skinny Chrome 12pk",
+      "goja_label": "LIQ",
+      "actual_cm": 1559.36
+    },
+    {
+      "asin": "B0DY9HK6R3",
+      "profit_rank": 73,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 16-300mm Canon RF*",
+      "goja_label": "REG",
+      "actual_cm": 1531.05
+    },
+    {
+      "asin": "B0CN1PCH1Y",
+      "profit_rank": 74,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 70-200 DN Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 1527.14
+    },
+    {
+      "asin": "B098KK8GFC",
+      "profit_rank": 75,
+      "tier": "NON_CORE",
+      "short_title": "AP 49mm 0.43X Lens",
+      "goja_label": "POT",
+      "actual_cm": 1423.88
+    },
+    {
+      "asin": "B0CLSDP5DK",
+      "profit_rank": 76,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 70-180 G2 Sony E",
+      "goja_label": "REG",
+      "actual_cm": 1405.76
+    },
+    {
+      "asin": "B077T3G4K3",
+      "profit_rank": 77,
+      "tier": "NON_CORE",
+      "short_title": "AP 62in Monopod",
+      "goja_label": "REG",
+      "actual_cm": 1394.5
+    },
+    {
+      "asin": "B09HMXRYTM",
+      "profit_rank": 78,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 35-150 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 1354.18
+    },
+    {
+      "asin": "B076MJLHP5",
+      "profit_rank": 79,
+      "tier": "NON_CORE",
+      "short_title": "Stand Metal",
+      "goja_label": "POT",
+      "actual_cm": 1341.18
+    },
+    {
+      "asin": "B00K5550QE",
+      "profit_rank": 80,
+      "tier": "NON_CORE",
+      "short_title": "AP 52mm 0.43X Lens",
+      "goja_label": "REG",
+      "actual_cm": 1274.24
+    },
+    {
+      "asin": "B009L77OXE",
+      "profit_rank": 81,
+      "tier": "NON_CORE",
+      "short_title": "AP TV Spray Cleaner 2oz",
+      "goja_label": "REG",
+      "actual_cm": 1262.62
+    },
+    {
+      "asin": "B07LCWBTFG",
+      "profit_rank": 82,
+      "tier": "NON_CORE",
+      "short_title": "Card Holder 12in Skinny Gold 12pk",
+      "goja_label": "LIQ",
+      "actual_cm": 1225.41
+    },
+    {
+      "asin": "B097S7DXM8",
+      "profit_rank": 83,
+      "tier": "NON_CORE",
+      "short_title": "2 PCK POT - ROUND GRASS",
+      "goja_label": "REG",
+      "actual_cm": 1190.41
+    },
+    {
+      "asin": "B08JVP1PMQ",
+      "profit_rank": 84,
+      "tier": "NON_CORE",
+      "short_title": "2oz Organic Rosemary",
+      "goja_label": "REG",
+      "actual_cm": 1164.66
+    },
+    {
+      "asin": "B01ERRQ802",
+      "profit_rank": 85,
+      "tier": "NON_CORE",
+      "short_title": "AP 6X5in Diffuser",
+      "goja_label": "REG",
+      "actual_cm": 1152.96
+    },
+    {
+      "asin": "B09NWJ2G3K",
+      "profit_rank": 86,
+      "tier": "NON_CORE",
+      "short_title": "JT Bed Cover",
+      "goja_label": "REG",
+      "actual_cm": 1108.21
+    },
+    {
+      "asin": "B0CJVNZ35X",
+      "profit_rank": 87,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 10-18 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 1106.18
+    },
+    {
+      "asin": "B077BWD2BB",
+      "profit_rank": 88,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 16mm Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 1102.86
+    },
+    {
+      "asin": "B095T1V43D",
+      "profit_rank": 89,
+      "tier": "NON_CORE",
+      "short_title": "2oz Fenugreek",
+      "goja_label": "REG",
+      "actual_cm": 1090.31
+    },
+    {
+      "asin": "B07HRX1J5R",
+      "profit_rank": 90,
+      "tier": "NON_CORE",
+      "short_title": "Window Bird Feeder House",
+      "goja_label": "POT",
+      "actual_cm": 1082.98
+    },
+    {
+      "asin": "B0F2M35JMX",
+      "profit_rank": 91,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 16-300mm Sony E*",
+      "goja_label": "LIQ",
+      "actual_cm": 1063.0
+    },
+    {
+      "asin": "B079SMW9R8",
+      "profit_rank": 92,
+      "tier": "NON_CORE",
+      "short_title": "JKU F&R Black",
+      "goja_label": "REG",
+      "actual_cm": 1057.74
+    },
+    {
+      "asin": "B01C3SCKI6",
+      "profit_rank": 93,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 30mm Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 1034.75
+    },
+    {
+      "asin": "B07V49YHFV",
+      "profit_rank": 94,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 14-24 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 1027.26
+    },
+    {
+      "asin": "B08LY4GCM8",
+      "profit_rank": 95,
+      "tier": "NON_CORE",
+      "short_title": "Roll-On Citronella",
+      "goja_label": "REG",
+      "actual_cm": 1014.56
+    },
+    {
+      "asin": "B00PT18QAQ",
+      "profit_rank": 96,
+      "tier": "NON_CORE",
+      "short_title": "60 PSI White Tire Gauge",
+      "goja_label": "REG",
+      "actual_cm": 1006.76
+    },
+    {
+      "asin": "B072NBF6RC",
+      "profit_rank": 97,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 24-70 Canon",
+      "goja_label": "REG",
+      "actual_cm": 1002.38
+    },
+    {
+      "asin": "B0FQCKT378",
+      "profit_rank": 98,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 20-200mm F3.5-6.3 DG Contemporary for Sony E",
+      "goja_label": "NEW",
+      "actual_cm": 991.3
+    },
+    {
+      "asin": "B073R7PLH1",
+      "profit_rank": 99,
+      "tier": "NON_CORE",
+      "short_title": "Classic 6oz Plastic 50 pc",
+      "goja_label": "REG",
+      "actual_cm": 986.16
+    },
+    {
+      "asin": "B0BV47LYN7",
+      "profit_rank": 100,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 50mm DN Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 951.6
+    },
+    {
+      "asin": "B0083WYDHI",
+      "profit_rank": 101,
+      "tier": "NON_CORE",
+      "short_title": "AP 58mm UV/CPL/ND4",
+      "goja_label": "REG",
+      "actual_cm": 920.88
+    },
+    {
+      "asin": "B07JLZHF9K",
+      "profit_rank": 102,
+      "tier": "NON_CORE",
+      "short_title": "JLU F&R Black",
+      "goja_label": "REG",
+      "actual_cm": 908.67
+    },
+    {
+      "asin": "B099ZJPRT5",
+      "profit_rank": 103,
+      "tier": "NON_CORE",
+      "short_title": "Carpet Cleaning Kit",
+      "goja_label": "REG",
+      "actual_cm": 891.33
+    },
+    {
+      "asin": "B002NLHXQ8",
+      "profit_rank": 104,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 24-70 Canon*",
+      "goja_label": "REG",
+      "actual_cm": 871.35
+    },
+    {
+      "asin": "B09BWGXRDM",
+      "profit_rank": 105,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 150-600 DN Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 842.4
+    },
+    {
+      "asin": "B089MDQX86",
+      "profit_rank": 106,
+      "tier": "NON_CORE",
+      "short_title": "Ground Bird Feeder 11in Square",
+      "goja_label": "LIQ",
+      "actual_cm": 817.57
+    },
+    {
+      "asin": "B08BJDVGMJ",
+      "profit_rank": 107,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 28-200 Sony E",
+      "goja_label": "REG",
+      "actual_cm": 806.68
+    },
+    {
+      "asin": "B0DH9B7KZB",
+      "profit_rank": 108,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 10-18 Canon RF*",
+      "goja_label": "REG",
+      "actual_cm": 795.5
+    },
+    {
+      "asin": "B075Y2H73B",
+      "profit_rank": 109,
+      "tier": "NON_CORE",
+      "short_title": "AP 55mm 0.43X Lens",
+      "goja_label": "POT",
+      "actual_cm": 760.59
+    },
+    {
+      "asin": "B00GR8KEMS",
+      "profit_rank": 110,
+      "tier": "NON_CORE",
+      "short_title": "AP Neck Strap",
+      "goja_label": "REG",
+      "actual_cm": 719.53
+    },
+    {
+      "asin": "B0DYNPG9NQ",
+      "profit_rank": 111,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 16-300mm Fujifilm X*",
+      "goja_label": "REG",
+      "actual_cm": 708.28
+    },
+    {
+      "asin": "B01FWI3W40",
+      "profit_rank": 112,
+      "tier": "NON_CORE",
+      "short_title": "AP CK All Natural",
+      "goja_label": "POT",
+      "actual_cm": 708.26
+    },
+    {
+      "asin": "B06ZYLZ8CL",
+      "profit_rank": 113,
+      "tier": "NON_CORE",
+      "short_title": "AP 3pk Diffuser",
+      "goja_label": "POT",
+      "actual_cm": 681.16
+    },
+    {
+      "asin": "B0D89H8JHR",
+      "profit_rank": 114,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 18-50 Canon RF",
+      "goja_label": "REG",
+      "actual_cm": 659.05
+    },
+    {
+      "asin": "B08288SF4L",
+      "profit_rank": 115,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 16mm Sony E",
+      "goja_label": "REG",
+      "actual_cm": 634.52
+    },
+    {
+      "asin": "B06Y6NVQ48",
+      "profit_rank": 116,
+      "tier": "NON_CORE",
+      "short_title": "AP 9X7in Diffuser",
+      "goja_label": "POT",
+      "actual_cm": 605.57
+    },
+    {
+      "asin": "B08XBG9XFF",
+      "profit_rank": 117,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 28-70 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 580.67
+    },
+    {
+      "asin": "B07KLCRTBP",
+      "profit_rank": 118,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 70-200 Canon*",
+      "goja_label": "REG",
+      "actual_cm": 577.08
+    },
+    {
+      "asin": "B0CKWJG3JJ",
+      "profit_rank": 119,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 70-180 G2 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 572.4
+    },
+    {
+      "asin": "B07G3F7T2F",
+      "profit_rank": 120,
+      "tier": "NON_CORE",
+      "short_title": "Metal Tube Feeder, 4 Ports, 2 Pack",
+      "goja_label": "LIQ",
+      "actual_cm": 567.7
+    },
+    {
+      "asin": "B01MRZH23T",
+      "profit_rank": 121,
+      "tier": "NON_CORE",
+      "short_title": "Caged Bird Feeder",
+      "goja_label": "LIQ",
+      "actual_cm": 538.51
+    },
+    {
+      "asin": "B0083WYE0E",
+      "profit_rank": 122,
+      "tier": "NON_CORE",
+      "short_title": "AP 67mm UV/CPL/ND4",
+      "goja_label": "REG",
+      "actual_cm": 534.45
+    },
+    {
+      "asin": "B08VQW1XSD",
+      "profit_rank": 123,
+      "tier": "NON_CORE",
+      "short_title": "Bug Mesh Sponge 6pack",
+      "goja_label": "REG",
+      "actual_cm": 530.58
+    },
+    {
+      "asin": "B00Z3N8GGY",
+      "profit_rank": 124,
+      "tier": "NON_CORE",
+      "short_title": "TJ & YJ Top Black",
+      "goja_label": "REG",
+      "actual_cm": 505.11
+    },
+    {
+      "asin": "B00X1E8WMU",
+      "profit_rank": 125,
+      "tier": "NON_CORE",
+      "short_title": "JK Top Black",
+      "goja_label": "REG",
+      "actual_cm": 496.09
+    },
+    {
+      "asin": "B0FML3Y6HC",
+      "profit_rank": 126,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 12mm Sony E*",
+      "goja_label": "NEW",
+      "actual_cm": 469.46
+    },
+    {
+      "asin": "B01C7A3W7S",
+      "profit_rank": 127,
+      "tier": "NON_CORE",
+      "short_title": "Sigma Mc-11*",
+      "goja_label": "REG",
+      "actual_cm": 460.43
+    },
+    {
+      "asin": "B07JZVP6R8",
+      "profit_rank": 128,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 56mm Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 457.0
+    },
+    {
+      "asin": "B0932FPTMS",
+      "profit_rank": 129,
+      "tier": "NON_CORE",
+      "short_title": "JT F&R Black",
+      "goja_label": "REG",
+      "actual_cm": 453.09
+    },
+    {
+      "asin": "B0083WYEHC",
+      "profit_rank": 130,
+      "tier": "NON_CORE",
+      "short_title": "AP 77mm UV/CPL/ND4",
+      "goja_label": "POT",
+      "actual_cm": 449.08
+    },
+    {
+      "asin": "B07ZS4Q79G",
+      "profit_rank": 131,
+      "tier": "NON_CORE",
+      "short_title": "Torch Stakes 4pk",
+      "goja_label": "LIQ",
+      "actual_cm": 447.04
+    },
+    {
+      "asin": "B07F268S2R",
+      "profit_rank": 132,
+      "tier": "NON_CORE",
+      "short_title": "Card Holder 12in Thick Chrome 12pk",
+      "goja_label": "LIQ",
+      "actual_cm": 429.6
+    },
+    {
+      "asin": "B0G2T4WR3S",
+      "profit_rank": 133,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 25-200 Sony E*",
+      "goja_label": "NEW",
+      "actual_cm": 412.88
+    },
+    {
+      "asin": "B0083WYD9Q",
+      "profit_rank": 134,
+      "tier": "NON_CORE",
+      "short_title": "AP 52mm UV/CPL/ND4",
+      "goja_label": "POT",
+      "actual_cm": 409.15
+    },
+    {
+      "asin": "B07JMFCXD9",
+      "profit_rank": 135,
+      "tier": "NON_CORE",
+      "short_title": "JLU F&R Red",
+      "goja_label": "LIQ",
+      "actual_cm": 381.72
+    },
+    {
+      "asin": "B005KK41ZK",
+      "profit_rank": 136,
+      "tier": "NON_CORE",
+      "short_title": "AP 58mm Lens Caps",
+      "goja_label": "POT",
+      "actual_cm": 351.85
+    },
+    {
+      "asin": "B00PV0IEDY",
+      "profit_rank": 137,
+      "tier": "NON_CORE",
+      "short_title": "AP Sling Backpack",
+      "goja_label": "POT",
+      "actual_cm": 350.34
+    },
+    {
+      "asin": "B0FQWNJS91",
+      "profit_rank": 138,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 35mm F1.2 DG II Art for Sony E",
+      "goja_label": "NEW",
+      "actual_cm": 346.3
+    },
+    {
+      "asin": "B0CJVRTY76",
+      "profit_rank": 139,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 10-18 Fujifilm*",
+      "goja_label": "REG",
+      "actual_cm": 345.14
+    },
+    {
+      "asin": "B014I58ZHW",
+      "profit_rank": 140,
+      "tier": "NON_CORE",
+      "short_title": "AP 49mm UV/CPL/ND4",
+      "goja_label": "POT",
+      "actual_cm": 343.99
+    },
+    {
+      "asin": "B07LCVCT92",
+      "profit_rank": 141,
+      "tier": "NON_CORE",
+      "short_title": "Card Holder 8in Skinny Black 12pk",
+      "goja_label": "LIQ",
+      "actual_cm": 338.21
+    },
+    {
+      "asin": "B0DH92WGH3",
+      "profit_rank": 142,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 28-105 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 333.14
+    },
+    {
+      "asin": "B07JCBSJB1",
+      "profit_rank": 143,
+      "tier": "NON_CORE",
+      "short_title": "Window Bird Feeder Square",
+      "goja_label": "POT",
+      "actual_cm": 292.24
+    },
+    {
+      "asin": "B0B91YP783",
+      "profit_rank": 144,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 24mm DN Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 281.94
+    },
+    {
+      "asin": "B0BMD377VK",
+      "profit_rank": 145,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 18-50 Fujifilm X*",
+      "goja_label": "REG",
+      "actual_cm": 281.13
+    },
+    {
+      "asin": "B0FVKQ6FFV",
+      "profit_rank": 146,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 70-180 Nikon Z*",
+      "goja_label": "NEW",
+      "actual_cm": 269.44
+    },
+    {
+      "asin": "B07ZG6GVZQ",
+      "profit_rank": 147,
+      "tier": "NON_CORE",
+      "short_title": "AP 95mm UV/CPL/ND4",
+      "goja_label": "REG",
+      "actual_cm": 268.5
+    },
+    {
+      "asin": "B0DNLQ7K4V",
+      "profit_rank": 148,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 30mm Canon RF*",
+      "goja_label": "REG",
+      "actual_cm": 261.23
+    },
+    {
+      "asin": "B07RMJYTGH",
+      "profit_rank": 149,
+      "tier": "NON_CORE",
+      "short_title": "AP 305C Flash Kit",
+      "goja_label": "POT",
+      "actual_cm": 260.76
+    },
+    {
+      "asin": "B0FML65PRM",
+      "profit_rank": 150,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 12mm Canon RF*",
+      "goja_label": "NEW",
+      "actual_cm": 257.96
+    },
+    {
+      "asin": "B0B2ZKD5NM",
+      "profit_rank": 151,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 16-28 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 255.84
+    },
+    {
+      "asin": "B08K3MXZCZ",
+      "profit_rank": 152,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 70-300 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 251.59
+    },
+    {
+      "asin": "B07P16DZSJ",
+      "profit_rank": 153,
+      "tier": "NON_CORE",
+      "short_title": "AP 55mm UV/CPL/ND4",
+      "goja_label": "POT",
+      "actual_cm": 248.51
+    },
+    {
+      "asin": "B07JM4V89G",
+      "profit_rank": 154,
+      "tier": "NON_CORE",
+      "short_title": "JLU F&R Grey",
+      "goja_label": "LIQ",
+      "actual_cm": 246.1
+    },
+    {
+      "asin": "B09DP27V2S",
+      "profit_rank": 155,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 18-300 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 237.12
+    },
+    {
+      "asin": "B094DKFG9J",
+      "profit_rank": 156,
+      "tier": "NON_CORE",
+      "short_title": "JT F&R Red",
+      "goja_label": "LIQ",
+      "actual_cm": 217.54
+    },
+    {
+      "asin": "B091FY99WN",
+      "profit_rank": 157,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 28-70 Sony E",
+      "goja_label": "REG",
+      "actual_cm": 197.65
+    },
+    {
+      "asin": "B08HGS2PLH",
+      "profit_rank": 158,
+      "tier": "NON_CORE",
+      "short_title": "Hummingbird Window Hanger 2pk",
+      "goja_label": "LIQ",
+      "actual_cm": 188.5
+    },
+    {
+      "asin": "B014I58ZW2",
+      "profit_rank": 159,
+      "tier": "NON_CORE",
+      "short_title": "AP 40.5mm UV/CPL/ND4",
+      "goja_label": "POT",
+      "actual_cm": 187.74
+    },
+    {
+      "asin": "B0CJYGP3CR",
+      "profit_rank": 160,
+      "tier": "NON_CORE",
+      "short_title": "Caged Bird Feeder Rose Gold",
+      "goja_label": "LIQ",
+      "actual_cm": 177.63
+    },
+    {
+      "asin": "B08GY9QQ13",
+      "profit_rank": 161,
+      "tier": "NON_CORE",
+      "short_title": "Thistle Tube Feeder 16 Port",
+      "goja_label": "REG",
+      "actual_cm": 174.91
+    },
+    {
+      "asin": "B0997KM4JX",
+      "profit_rank": 162,
+      "tier": "NON_CORE",
+      "short_title": "AP 49mm Lens Caps",
+      "goja_label": "POT",
+      "actual_cm": 173.28
+    },
+    {
+      "asin": "B0083WYE7C",
+      "profit_rank": 163,
+      "tier": "NON_CORE",
+      "short_title": "AP 72mm UV/CPL/ND4",
+      "goja_label": "POT",
+      "actual_cm": 160.88
+    },
+    {
+      "asin": "B0BZWP2DQN",
+      "profit_rank": 164,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 23mm Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 146.19
+    },
+    {
+      "asin": "B0DNLPJQLW",
+      "profit_rank": 165,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 16mm Canon RF*",
+      "goja_label": "REG",
+      "actual_cm": 144.96
+    },
+    {
+      "asin": "B08B34HWKV",
+      "profit_rank": 166,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 28-200 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 138.06
+    },
+    {
+      "asin": "B07TP4YM1F",
+      "profit_rank": 167,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 17-28 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 135.62
+    },
+    {
+      "asin": "B0997LFFBX",
+      "profit_rank": 168,
+      "tier": "NON_CORE",
+      "short_title": "AP 77mm Lens Caps",
+      "goja_label": "POT",
+      "actual_cm": 120.75
+    },
+    {
+      "asin": "B07JMHW679",
+      "profit_rank": 169,
+      "tier": "NON_CORE",
+      "short_title": "JLU F&R Blue",
+      "goja_label": "LIQ",
+      "actual_cm": 120.7
+    },
+    {
+      "asin": "B081Z9FXQ3",
+      "profit_rank": 170,
+      "tier": "NON_CORE",
+      "short_title": "AP UNV-2 Flash",
+      "goja_label": "REG",
+      "actual_cm": 114.6
+    },
+    {
+      "asin": "B08FF69BVK",
+      "profit_rank": 171,
+      "tier": "NON_CORE",
+      "short_title": "Window Bird Feeder Side Suction Cups",
+      "goja_label": "POT",
+      "actual_cm": 106.44
+    },
+    {
+      "asin": "B077BWK9ZD",
+      "profit_rank": 172,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 16mm M43*",
+      "goja_label": "REG",
+      "actual_cm": 104.1
+    },
+    {
+      "asin": "B0D1W1SRGT",
+      "profit_rank": 173,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 28-75 G2 Nikon Z*",
+      "goja_label": "DIS",
+      "actual_cm": 96.61
+    },
+    {
+      "asin": "B09JQRP1PG",
+      "profit_rank": 174,
+      "tier": "NON_CORE",
+      "short_title": "MF Anti-Fog Spray",
+      "goja_label": "REG",
+      "actual_cm": 94.6
+    },
+    {
+      "asin": "B07YM2NZ9X",
+      "profit_rank": 175,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 16mm EF-M*",
+      "goja_label": "REG",
+      "actual_cm": 79.31
+    },
+    {
+      "asin": "B0D81586GK",
+      "profit_rank": 176,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 18-50 Canon RF*",
+      "goja_label": "REG",
+      "actual_cm": 77.52
+    },
+    {
+      "asin": "B0997VP5PT",
+      "profit_rank": 177,
+      "tier": "NON_CORE",
+      "short_title": "AP 55mm Lens Caps",
+      "goja_label": "POT",
+      "actual_cm": 69.11
+    },
+    {
+      "asin": "B0083WYDRI",
+      "profit_rank": 178,
+      "tier": "NON_CORE",
+      "short_title": "AP 62mm UV/CPL/ND4",
+      "goja_label": "POT",
+      "actual_cm": 68.53
+    },
+    {
+      "asin": "B07YM1RWCF",
+      "profit_rank": 179,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 30mm EF-M*",
+      "goja_label": "LIQ",
+      "actual_cm": 49.79
+    },
+    {
+      "asin": "B07KGQ1X58",
+      "profit_rank": 180,
+      "tier": "NON_CORE",
+      "short_title": "FT Scrubber Grey",
+      "goja_label": "LIQ",
+      "actual_cm": 47.97
+    },
+    {
+      "asin": "B097TWBCS4",
+      "profit_rank": 181,
+      "tier": "NON_CORE",
+      "short_title": "FT Scrubber Blue, XL",
+      "goja_label": "LIQ",
+      "actual_cm": 28.21
+    },
+    {
+      "asin": "B08KGQR14B",
+      "profit_rank": 182,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 105mm DN Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 27.06
+    },
+    {
+      "asin": "B07JR6B5P1",
+      "profit_rank": 183,
+      "tier": "NON_CORE",
+      "short_title": "Roll-on Rescue Set",
+      "goja_label": "POT",
+      "actual_cm": 21.94
+    },
+    {
+      "asin": "B0FJTB2HV3",
+      "profit_rank": 184,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 16-30 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 21.74
+    },
+    {
+      "asin": "B00CBQ5X5S",
+      "profit_rank": 185,
+      "tier": "NON_CORE",
+      "short_title": "Sigma Usb Dock Nikon*",
+      "goja_label": "DIS",
+      "actual_cm": 21.35
+    },
+    {
+      "asin": "B00A35X6NU",
+      "profit_rank": 186,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 35mm Canon*",
+      "goja_label": "LIQ",
+      "actual_cm": 17.16
+    },
+    {
+      "asin": "B093JQ7XPK",
+      "profit_rank": 187,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 35mm DN Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 11.87
+    },
+    {
+      "asin": "B07JFSTBQ9",
+      "profit_rank": 188,
+      "tier": "NON_CORE",
+      "short_title": "Roll-on Shield",
+      "goja_label": "LIQ",
+      "actual_cm": 5.86
+    },
+    {
+      "asin": "B01MYXLZSZ",
+      "profit_rank": 189,
+      "tier": "NON_CORE",
+      "short_title": "Mini Hummingbird 4pk",
+      "goja_label": "LIQ",
+      "actual_cm": 2.95
+    },
+    {
+      "asin": "B01M0OFLWF",
+      "profit_rank": 190,
+      "tier": "NON_CORE",
+      "short_title": "Stand Wood",
+      "goja_label": "DIS",
+      "actual_cm": 2.77
+    },
+    {
+      "asin": "B08FRR82WP",
+      "profit_rank": 191,
+      "tier": "NON_CORE",
+      "short_title": "2oz Dream",
+      "goja_label": "LIQ",
+      "actual_cm": 2.55
+    },
+    {
+      "asin": "B095RHFM4Q",
+      "profit_rank": 192,
+      "tier": "NON_CORE",
+      "short_title": "Roll-On Frankincense + Myrrh",
+      "goja_label": "LIQ",
+      "actual_cm": 2.33
+    },
+    {
+      "asin": "B0949LHT72",
+      "profit_rank": 193,
+      "tier": "NON_CORE",
+      "short_title": "\"Child of God\" Knotted Set - (Blue Stars)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0949L25CF",
+      "profit_rank": 194,
+      "tier": "NON_CORE",
+      "short_title": "\"Child of God\" Knotted Set - (Pink Hearts)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0947GSCRM",
+      "profit_rank": 195,
+      "tier": "NON_CORE",
+      "short_title": "\"Child of God\" Onsie Set - (Grey Elephants)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B092G7SSJS",
+      "profit_rank": 196,
+      "tier": "NON_CORE",
+      "short_title": "\"Child of God\" Sleep Sack - (0-6M)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B092G4B6Q3",
+      "profit_rank": 197,
+      "tier": "NON_CORE",
+      "short_title": "\"Child of God\" Sleep Sack - (12-18M)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B092GHGWNF",
+      "profit_rank": 198,
+      "tier": "NON_CORE",
+      "short_title": "\"Child of God\" Sleep Sack - (6-12M)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01MXPPUNN",
+      "profit_rank": 199,
+      "tier": "NON_CORE",
+      "short_title": "\"Child of God\" Swaddle",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01HKX4GGI",
+      "profit_rank": 200,
+      "tier": "NON_CORE",
+      "short_title": "\"Godchild\" Swaddle - (Black)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0948F9PKL",
+      "profit_rank": 201,
+      "tier": "NON_CORE",
+      "short_title": "\"Hold Me\" Onsie Set - (Grey Stars)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01MTS232X",
+      "profit_rank": 202,
+      "tier": "NON_CORE",
+      "short_title": "\"Hold Me\" Swaddle - (Black)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01HKXY1FE",
+      "profit_rank": 203,
+      "tier": "NON_CORE",
+      "short_title": "\"May the Lord\" - Swaddle",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08WHLSWP2",
+      "profit_rank": 204,
+      "tier": "NON_CORE",
+      "short_title": "(Congrats) Letter Set Red",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08WFH5KZ1",
+      "profit_rank": 205,
+      "tier": "NON_CORE",
+      "short_title": "(N-Z) Letter Set Gold",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08H6SJ4ZP",
+      "profit_rank": 206,
+      "tier": "NON_CORE",
+      "short_title": "13.5IN BLACK PLNTR - GRASS",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08H76M4VJ",
+      "profit_rank": 207,
+      "tier": "NON_CORE",
+      "short_title": "13.5IN WHITE PLNTR - GRASS",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07X7DVK8K",
+      "profit_rank": 208,
+      "tier": "NON_CORE",
+      "short_title": "13IN PLNTR - RED",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07X7FF8GG",
+      "profit_rank": 209,
+      "tier": "NON_CORE",
+      "short_title": "13IN PLNTR - YLLW",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07X2TYP9R",
+      "profit_rank": 210,
+      "tier": "NON_CORE",
+      "short_title": "15 Pack w/o pot",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09883LTG8",
+      "profit_rank": 211,
+      "tier": "NON_CORE",
+      "short_title": "16 Pack w/floral foam",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00XCANO4O",
+      "profit_rank": 212,
+      "tier": "NON_CORE",
+      "short_title": "160 PSI Dual Tire Gauge",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08ZCDTKBD",
+      "profit_rank": 213,
+      "tier": "NON_CORE",
+      "short_title": "160 PSI Long Tire Gauge w/ valve adapter",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01AO1ZBLW",
+      "profit_rank": 214,
+      "tier": "NON_CORE",
+      "short_title": "170 PSI Tire Inflator",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07ZQMY4C7",
+      "profit_rank": 215,
+      "tier": "NON_CORE",
+      "short_title": "250 PSI Digital Tire Inflator",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00UNTU3VO",
+      "profit_rank": 216,
+      "tier": "NON_CORE",
+      "short_title": "28in Car Duster",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00O82MJOG",
+      "profit_rank": 217,
+      "tier": "NON_CORE",
+      "short_title": "2in1 Pumice Lemongrass",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08FRS2T1V",
+      "profit_rank": 218,
+      "tier": "NON_CORE",
+      "short_title": "2oz Calm",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08JWNJYDL",
+      "profit_rank": 219,
+      "tier": "NON_CORE",
+      "short_title": "2oz Peppermint",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08JXC42KF",
+      "profit_rank": 220,
+      "tier": "NON_CORE",
+      "short_title": "2oz Rosemary",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08FRPXKTJ",
+      "profit_rank": 221,
+      "tier": "NON_CORE",
+      "short_title": "2oz Shield",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0D6X23DV6",
+      "profit_rank": 222,
+      "tier": "NON_CORE",
+      "short_title": "2oz Tea Tree",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B095S228B3",
+      "profit_rank": 223,
+      "tier": "NON_CORE",
+      "short_title": "2oz Trail Guard",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09YKMBN12",
+      "profit_rank": 224,
+      "tier": "NON_CORE",
+      "short_title": "2pk Exfoliating Mitt + Suction Hook",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07SN6GLMC",
+      "profit_rank": 225,
+      "tier": "NON_CORE",
+      "short_title": "3 PCK POT - BLCK",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0987ZDFTW",
+      "profit_rank": 226,
+      "tier": "NON_CORE",
+      "short_title": "3 PCK POT - GRY",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098H393Z3",
+      "profit_rank": 227,
+      "tier": "NON_CORE",
+      "short_title": "3 PCK POT - TOPIARY",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01K77YEPM",
+      "profit_rank": 228,
+      "tier": "NON_CORE",
+      "short_title": "4oz Cedarwood",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01GXOXYSG",
+      "profit_rank": 229,
+      "tier": "NON_CORE",
+      "short_title": "4oz Citronella",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01MYVVGN1",
+      "profit_rank": 230,
+      "tier": "NON_CORE",
+      "short_title": "4oz Copaiba",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01755MVMM",
+      "profit_rank": 231,
+      "tier": "NON_CORE",
+      "short_title": "4oz Eucalyptus",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01M0XCKUP",
+      "profit_rank": 232,
+      "tier": "NON_CORE",
+      "short_title": "4oz Lavender",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08FRQ5NWK",
+      "profit_rank": 233,
+      "tier": "NON_CORE",
+      "short_title": "4oz Lemon",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098KNDGCJ",
+      "profit_rank": 234,
+      "tier": "NON_CORE",
+      "short_title": "5pc Baby Set - (Blue Stars)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098KMV8NR",
+      "profit_rank": 235,
+      "tier": "NON_CORE",
+      "short_title": "5pc Baby Set - (Grey Chevron)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098KQBWHF",
+      "profit_rank": 236,
+      "tier": "NON_CORE",
+      "short_title": "5pc Baby Set - (Pink Hearts)",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08GFD2FSS",
+      "profit_rank": 237,
+      "tier": "NON_CORE",
+      "short_title": "6 Pack bouquet - Pink",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08GFJV68L",
+      "profit_rank": 238,
+      "tier": "NON_CORE",
+      "short_title": "6 Pack bouquet - Red",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08GFKHD72",
+      "profit_rank": 239,
+      "tier": "NON_CORE",
+      "short_title": "6 Pack bouquet - Yellow",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00XPL88NC",
+      "profit_rank": 240,
+      "tier": "NON_CORE",
+      "short_title": "60 PSI Long Tire Gauge",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08ZCQSZG4",
+      "profit_rank": 241,
+      "tier": "NON_CORE",
+      "short_title": "60 PSI Long Tire Gauge w/ valve adapter",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098PF5PG1",
+      "profit_rank": 242,
+      "tier": "NON_CORE",
+      "short_title": "60in (I) Single Letter - Gold",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098PFSRK9",
+      "profit_rank": 243,
+      "tier": "NON_CORE",
+      "short_title": "60in (L) Single Letter - Gold",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098PDY663",
+      "profit_rank": 244,
+      "tier": "NON_CORE",
+      "short_title": "60in (O) Single Letter - Gold",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098PD5SYY",
+      "profit_rank": 245,
+      "tier": "NON_CORE",
+      "short_title": "60in (X) Single Letter - Gold",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B089MCBMNV",
+      "profit_rank": 246,
+      "tier": "NON_CORE",
+      "short_title": "AirBag Packable Bag",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B089YWS12Z",
+      "profit_rank": 247,
+      "tier": "NON_CORE",
+      "short_title": "AirBag Packable Bag with insert",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B007SXJ1A2",
+      "profit_rank": 248,
+      "tier": "NON_CORE",
+      "short_title": "ALTURA PHOTO, 52MM FULL ND 2/4/8 KITS, PLASTIC WITH POUCH/FK0027",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07RY411XK",
+      "profit_rank": 249,
+      "tier": "NON_CORE",
+      "short_title": "Angel Wings",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00YB3XM16",
+      "profit_rank": 250,
+      "tier": "NON_CORE",
+      "short_title": "AP 10 Pack Empty B.",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00MYGRPRY",
+      "profit_rank": 251,
+      "tier": "NON_CORE",
+      "short_title": "AP 58MM Comp Filter Kit",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0057CPD1M",
+      "profit_rank": 252,
+      "tier": "NON_CORE",
+      "short_title": "AP 58MM Prof Bundle",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B005BDAR5E",
+      "profit_rank": 253,
+      "tier": "NON_CORE",
+      "short_title": "AP 58MM Rubber Hood",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0997L46LT",
+      "profit_rank": 254,
+      "tier": "NON_CORE",
+      "short_title": "AP 67mm Lens Caps",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07Q6ZCCY8",
+      "profit_rank": 255,
+      "tier": "NON_CORE",
+      "short_title": "AP 6-in-1 Monopod",
+      "goja_label": "POT",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B007W5B59G",
+      "profit_rank": 256,
+      "tier": "NON_CORE",
+      "short_title": "AP 72-77MM Ring",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01ND1GP3C",
+      "profit_rank": 257,
+      "tier": "NON_CORE",
+      "short_title": "AP 8MM Lens Nikon",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07Z8H4HS1",
+      "profit_rank": 258,
+      "tier": "NON_CORE",
+      "short_title": "AP Accessory Bundle",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09KZJV6SS",
+      "profit_rank": 259,
+      "tier": "NON_CORE",
+      "short_title": "AP Cleaning Wipes 2pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0CFG3HLF8",
+      "profit_rank": 260,
+      "tier": "NON_CORE",
+      "short_title": "AP Hard Case",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07MBGLR2T",
+      "profit_rank": 261,
+      "tier": "NON_CORE",
+      "short_title": "AP Pro Neck Strap",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01LWIS76G",
+      "profit_rank": 262,
+      "tier": "NON_CORE",
+      "short_title": "AP Shoulder Bag",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07M6RD82R",
+      "profit_rank": 263,
+      "tier": "NON_CORE",
+      "short_title": "AP Venture Bag",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B017L3689K",
+      "profit_rank": 264,
+      "tier": "NON_CORE",
+      "short_title": "AP Wrist Strap",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07PFF1WVN",
+      "profit_rank": 265,
+      "tier": "NON_CORE",
+      "short_title": "AS Tire Gauge 75PSI",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01GUNETJS",
+      "profit_rank": 266,
+      "tier": "NON_CORE",
+      "short_title": "Baby Casting Kit 2pk",
+      "goja_label": "VIT",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08BYYXCCQ",
+      "profit_rank": 267,
+      "tier": "NON_CORE",
+      "short_title": "Baby Casting Kit 5pk",
+      "goja_label": "VIT",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09QH747LP",
+      "profit_rank": 268,
+      "tier": "NON_CORE",
+      "short_title": "Baby Ink Print",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B074DHQBKT",
+      "profit_rank": 269,
+      "tier": "NON_CORE",
+      "short_title": "Baby Refill, 1 & 2",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09DQ893WK",
+      "profit_rank": 270,
+      "tier": "NON_CORE",
+      "short_title": "Backpack, Blue",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B099P14HSK",
+      "profit_rank": 271,
+      "tier": "NON_CORE",
+      "short_title": "BANANA - 2PCK",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B071G96L8T",
+      "profit_rank": 272,
+      "tier": "NON_CORE",
+      "short_title": "BB 6oz Plastic 2 pc",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B094YHMNKD",
+      "profit_rank": 273,
+      "tier": "NON_CORE",
+      "short_title": "Bed Frame Slat Support, 3 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B094YM24G5",
+      "profit_rank": 274,
+      "tier": "NON_CORE",
+      "short_title": "Bed Frame Slat Support, 6 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B003LDV2M8",
+      "profit_rank": 275,
+      "tier": "NON_CORE",
+      "short_title": "Belly Casting Kit Smooth",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B003LEN7TI",
+      "profit_rank": 276,
+      "tier": "NON_CORE",
+      "short_title": "Belly Casting Kit, Natural",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B000H6NTD2",
+      "profit_rank": 277,
+      "tier": "NON_CORE",
+      "short_title": "Belly Paint",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B083F8VVDL",
+      "profit_rank": 278,
+      "tier": "NON_CORE",
+      "short_title": "Bird Feeder & Plant Station, 3 Hooks 2 Holders",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B075H35K1K",
+      "profit_rank": 279,
+      "tier": "NON_CORE",
+      "short_title": "Bird Feeder Station 4 Hooks, 5 Prongs 91in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08CXJ3Q44",
+      "profit_rank": 280,
+      "tier": "NON_CORE",
+      "short_title": "Bird Feeder Station 6 Hooks, 5 Prongs 91in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07B9NSWX8",
+      "profit_rank": 281,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, Black, 28-48in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B072F1KZFM",
+      "profit_rank": 282,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, Black, 48-84in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07FSQD239",
+      "profit_rank": 283,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, Brass, 28-48in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07FSZLRNX",
+      "profit_rank": 284,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, Brass, 48-84in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B071DT4DJ6",
+      "profit_rank": 285,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, Gold, 28-48in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07B9PM7HN",
+      "profit_rank": 286,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, Gold, 48-84in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07FSS8X3X",
+      "profit_rank": 287,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, Gold, 86-120in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07B9PZM55",
+      "profit_rank": 288,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, Nickel, 28-48in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07TTKNP3T",
+      "profit_rank": 289,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, Nickel, 86-120in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07TTKMWGQ",
+      "profit_rank": 290,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, Silver, 28-48in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07TTKNCDG",
+      "profit_rank": 291,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, Silver, 48-84in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07FSZSW3C",
+      "profit_rank": 292,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, Silver, 86-120in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07258F5S6",
+      "profit_rank": 293,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, White, 28-48in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07FSX3S9F",
+      "profit_rank": 294,
+      "tier": "NON_CORE",
+      "short_title": "Birdcage Crtn Rd, White, 86-120in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01LW5D15L",
+      "profit_rank": 295,
+      "tier": "NON_CORE",
+      "short_title": "Black Log Carrier",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07K1QVJ29",
+      "profit_rank": 296,
+      "tier": "NON_CORE",
+      "short_title": "Brown Log Carrier",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08VDW2M3L",
+      "profit_rank": 297,
+      "tier": "NON_CORE",
+      "short_title": "Bungee Cargo Net 3x4",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09BXPVM84",
+      "profit_rank": 298,
+      "tier": "NON_CORE",
+      "short_title": "CACTUS 3PC  - BLK",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0BZGTCQMF",
+      "profit_rank": 299,
+      "tier": "NON_CORE",
+      "short_title": "CACTUS 3PC - WHITE",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09BXPYKNR",
+      "profit_rank": 300,
+      "tier": "NON_CORE",
+      "short_title": "CACTUS ROUND - BLK",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0992QMKDL",
+      "profit_rank": 301,
+      "tier": "NON_CORE",
+      "short_title": "CACTUS ROUND - WHITE",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B06Y1HQDQQ",
+      "profit_rank": 302,
+      "tier": "NON_CORE",
+      "short_title": "Canon 35mm F2.8 *",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B093TSMXTV",
+      "profit_rank": 303,
+      "tier": "NON_CORE",
+      "short_title": "Canvas Cheetah",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07BH222HK",
+      "profit_rank": 304,
+      "tier": "NON_CORE",
+      "short_title": "Canvas Kauai",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B093X16DWQ",
+      "profit_rank": 305,
+      "tier": "NON_CORE",
+      "short_title": "Canvas Palm Leaf",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B093TRGGN1",
+      "profit_rank": 306,
+      "tier": "NON_CORE",
+      "short_title": "Canvas Pink Stripe",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B093TSNHS9",
+      "profit_rank": 307,
+      "tier": "NON_CORE",
+      "short_title": "Canvas Tie-Dye",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07LCWH13V",
+      "profit_rank": 308,
+      "tier": "NON_CORE",
+      "short_title": "Card Holder 8\" Skinny Gold 12 pcs",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07F78RQGH",
+      "profit_rank": 309,
+      "tier": "NON_CORE",
+      "short_title": "Card Holder 8\" Thick Silver 12 pcs",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0792M55FY",
+      "profit_rank": 310,
+      "tier": "NON_CORE",
+      "short_title": "Card Holder Angled Satin 12 pcs",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07HR2D1LW",
+      "profit_rank": 311,
+      "tier": "NON_CORE",
+      "short_title": "Card Holder Cylinder Black 12 pcs",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0C2ZJS76H",
+      "profit_rank": 312,
+      "tier": "NON_CORE",
+      "short_title": "Casting Stone 1200g",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098R3F1WP",
+      "profit_rank": 313,
+      "tier": "NON_CORE",
+      "short_title": "Ceramic Car Wax Kit",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098H74K33",
+      "profit_rank": 314,
+      "tier": "NON_CORE",
+      "short_title": "Chambong Bride/Groom 2pc 6oz Set",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01NAGLNDY",
+      "profit_rank": 315,
+      "tier": "NON_CORE",
+      "short_title": "Compressor for Car Tyre",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B014AQ8O52",
+      "profit_rank": 316,
+      "tier": "NON_CORE",
+      "short_title": "Convex Plant Hanger 14in Black, 1 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B06Y2GTXBC",
+      "profit_rank": 317,
+      "tier": "NON_CORE",
+      "short_title": "Cooler Black",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098PFZFKF",
+      "profit_rank": 318,
+      "tier": "NON_CORE",
+      "short_title": "Cooler Navy Stars",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00VV7GPMS",
+      "profit_rank": 319,
+      "tier": "NON_CORE",
+      "short_title": "Cooler Turq",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08NTHDD34",
+      "profit_rank": 320,
+      "tier": "NON_CORE",
+      "short_title": "Coring Aerator, 4 Spikes",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07B9NNCT5",
+      "profit_rank": 321,
+      "tier": "NON_CORE",
+      "short_title": "Curtain Rod Elysian 72-144in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B072F2CSSB",
+      "profit_rank": 322,
+      "tier": "NON_CORE",
+      "short_title": "Deck Hook  30in & Clamp 2in, 2 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B072Z9F6G4",
+      "profit_rank": 323,
+      "tier": "NON_CORE",
+      "short_title": "Deck Hook 49in 2pk",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08259FL5F",
+      "profit_rank": 324,
+      "tier": "NON_CORE",
+      "short_title": "Deck Rail Clamps, Pack2",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07NPRJ6DS",
+      "profit_rank": 325,
+      "tier": "NON_CORE",
+      "short_title": "Fanny Pack Blue",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07NPQT7HF",
+      "profit_rank": 326,
+      "tier": "NON_CORE",
+      "short_title": "Fanny Pack Red",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07D3RZF16",
+      "profit_rank": 327,
+      "tier": "NON_CORE",
+      "short_title": "Fence 24 x 24in Tulip, 5 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07VV6QMRQ",
+      "profit_rank": 328,
+      "tier": "NON_CORE",
+      "short_title": "Fireproof Bag",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B06XG7YXJ1",
+      "profit_rank": 329,
+      "tier": "NON_CORE",
+      "short_title": "FT Scrubber Blue",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07FM9CW22",
+      "profit_rank": 330,
+      "tier": "NON_CORE",
+      "short_title": "FT Scrubber Clear",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B097TSVM94",
+      "profit_rank": 331,
+      "tier": "NON_CORE",
+      "short_title": "FT Scrubber Grey, XL",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B06WW72KCD",
+      "profit_rank": 332,
+      "tier": "NON_CORE",
+      "short_title": "FT Scrubber Pink",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B076Y1HYYX",
+      "profit_rank": 333,
+      "tier": "NON_CORE",
+      "short_title": "Garden Staple, 50 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B000F5VHQQ",
+      "profit_rank": 334,
+      "tier": "NON_CORE",
+      "short_title": "Gauze, 1 PK",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00MZHI5T4",
+      "profit_rank": 335,
+      "tier": "NON_CORE",
+      "short_title": "Gauze, 8 PK",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07JDX5WN8",
+      "profit_rank": 336,
+      "tier": "NON_CORE",
+      "short_title": "Gift Set Singles 8 pc",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08D3V9ZKY",
+      "profit_rank": 337,
+      "tier": "NON_CORE",
+      "short_title": "Gothic Design Trellis 58 x 16\" Black, 2 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07N2VNSCL",
+      "profit_rank": 338,
+      "tier": "NON_CORE",
+      "short_title": "Grab Handles Black",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07W1W9G7G",
+      "profit_rank": 339,
+      "tier": "NON_CORE",
+      "short_title": "Grab Handles Green",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B095G4PX88",
+      "profit_rank": 340,
+      "tier": "NON_CORE",
+      "short_title": "Greek Letters Omicron",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B095FJYTS6",
+      "profit_rank": 341,
+      "tier": "NON_CORE",
+      "short_title": "Greek Letters Theta",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01LVV3D7S",
+      "profit_rank": 342,
+      "tier": "NON_CORE",
+      "short_title": "Green Log Carrier",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07K1D94B2",
+      "profit_rank": 343,
+      "tier": "NON_CORE",
+      "short_title": "Grey Log Carrier",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00T95H1PE",
+      "profit_rank": 344,
+      "tier": "NON_CORE",
+      "short_title": "Grill Brush",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08LZL156F",
+      "profit_rank": 345,
+      "tier": "NON_CORE",
+      "short_title": "Ground Anchor 15in Pack8",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B076XW37FB",
+      "profit_rank": 346,
+      "tier": "NON_CORE",
+      "short_title": "Ground Anchor 15in Pack8 w/ Rope",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08B85JPL5",
+      "profit_rank": 347,
+      "tier": "NON_CORE",
+      "short_title": "Ground Anchor 16in, 4 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07G3HMYGV",
+      "profit_rank": 348,
+      "tier": "NON_CORE",
+      "short_title": "Ground Anchor 16in, 4 Pack w/ Torque Bar",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07DR9Y9V7",
+      "profit_rank": 349,
+      "tier": "NON_CORE",
+      "short_title": "Ground Anchor 24in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09DQ7NX36",
+      "profit_rank": 350,
+      "tier": "NON_CORE",
+      "short_title": "Gym Bag Black",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09DQ8KRK9",
+      "profit_rank": 351,
+      "tier": "NON_CORE",
+      "short_title": "Gym Bag Pink",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08CRZRVNL",
+      "profit_rank": 352,
+      "tier": "NON_CORE",
+      "short_title": "Happy Birthday Set",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B06XY2PKRF",
+      "profit_rank": 353,
+      "tier": "NON_CORE",
+      "short_title": "HP 1000 Top Black",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B073X8L133",
+      "profit_rank": 354,
+      "tier": "NON_CORE",
+      "short_title": "Hummingbird Window Hanger 1pk",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00JWZWRY6",
+      "profit_rank": 355,
+      "tier": "NON_CORE",
+      "short_title": "JK & JKU Front Black",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01N2NDY96",
+      "profit_rank": 356,
+      "tier": "NON_CORE",
+      "short_title": "JK & JKU Front Gray",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B076BRP4PR",
+      "profit_rank": 357,
+      "tier": "NON_CORE",
+      "short_title": "JK Top Red",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B079SYK6C8",
+      "profit_rank": 358,
+      "tier": "NON_CORE",
+      "short_title": "JKU F&R Gray",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B079SMLLV7",
+      "profit_rank": 359,
+      "tier": "NON_CORE",
+      "short_title": "JKU F&R Red",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01LRCOMS0",
+      "profit_rank": 360,
+      "tier": "NON_CORE",
+      "short_title": "JKU Top Blue",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07DFVTQRW",
+      "profit_rank": 361,
+      "tier": "NON_CORE",
+      "short_title": "JL & JLU Front Black",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07DFV1S7P",
+      "profit_rank": 362,
+      "tier": "NON_CORE",
+      "short_title": "JL & JLU Front Brown",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09R2J278S",
+      "profit_rank": 363,
+      "tier": "NON_CORE",
+      "short_title": "JLU Floor Mats",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07JLRHT5P",
+      "profit_rank": 364,
+      "tier": "NON_CORE",
+      "short_title": "JLU Rear Red",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07DDMVLY1",
+      "profit_rank": 365,
+      "tier": "NON_CORE",
+      "short_title": "JLU Top Blue",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07DDLW45G",
+      "profit_rank": 366,
+      "tier": "NON_CORE",
+      "short_title": "JLU Top Green",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09PZGCN4T",
+      "profit_rank": 367,
+      "tier": "NON_CORE",
+      "short_title": "JLU Top Orange",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07DDMJGVV",
+      "profit_rank": 368,
+      "tier": "NON_CORE",
+      "short_title": "JLU Top Red",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09PZGXT7K",
+      "profit_rank": 369,
+      "tier": "NON_CORE",
+      "short_title": "JLU Top White",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09C8ZRNPN",
+      "profit_rank": 370,
+      "tier": "NON_CORE",
+      "short_title": "JT Front Orange",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B086VQW3LV",
+      "profit_rank": 371,
+      "tier": "NON_CORE",
+      "short_title": "Lazy Susan 18in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09DGTMGZM",
+      "profit_rank": 372,
+      "tier": "NON_CORE",
+      "short_title": "Mesh Tote, Blue",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09DGT7M5G",
+      "profit_rank": 373,
+      "tier": "NON_CORE",
+      "short_title": "Mesh Tote, Gray",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09DGV9JFW",
+      "profit_rank": 374,
+      "tier": "NON_CORE",
+      "short_title": "Mesh Tote, Pink Stripe",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B071V8WYS7",
+      "profit_rank": 375,
+      "tier": "NON_CORE",
+      "short_title": "Mesh XL Black",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098PGBLL6",
+      "profit_rank": 376,
+      "tier": "NON_CORE",
+      "short_title": "Mesh XL Blue",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0CKDN2DVF",
+      "profit_rank": 377,
+      "tier": "NON_CORE",
+      "short_title": "Metal Tube Feeder 4 Port Copper",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07T7MZZFQ",
+      "profit_rank": 378,
+      "tier": "NON_CORE",
+      "short_title": "Metal Tube Feeder 6 Port 2pk",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0CKGJQSWB",
+      "profit_rank": 379,
+      "tier": "NON_CORE",
+      "short_title": "Metal Tube Feeder 6 Port 2pk Copper",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B075WZ25H5",
+      "profit_rank": 380,
+      "tier": "NON_CORE",
+      "short_title": "Metal Tube Feeder, 4 Ports",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B078MPB25M",
+      "profit_rank": 381,
+      "tier": "NON_CORE",
+      "short_title": "Metal Wall Decor Rectangular Black 44in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07FGWKQW3",
+      "profit_rank": 382,
+      "tier": "NON_CORE",
+      "short_title": "Metal Wall Decor Rectangular Brown 41.5in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B099GKXS27",
+      "profit_rank": 383,
+      "tier": "NON_CORE",
+      "short_title": "MF Blended Cloth Set 4pk",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07NSLXQM4",
+      "profit_rank": 384,
+      "tier": "NON_CORE",
+      "short_title": "MF Glove 2pk",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07VP68VH8",
+      "profit_rank": 385,
+      "tier": "NON_CORE",
+      "short_title": "Milestone Blanket",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07473TMXF",
+      "profit_rank": 386,
+      "tier": "NON_CORE",
+      "short_title": "Mini 3oz Glass 2 pc",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B097G89KZC",
+      "profit_rank": 387,
+      "tier": "NON_CORE",
+      "short_title": "Moisturizing Masks 10pk Gift Set",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B095PXXSVK",
+      "profit_rank": 388,
+      "tier": "NON_CORE",
+      "short_title": "Moisturizing Masks 3pk",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0949GQBWC",
+      "profit_rank": 389,
+      "tier": "NON_CORE",
+      "short_title": "Mommy + Me Set (S/M) - Grey Stripe",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07NS29NHH",
+      "profit_rank": 390,
+      "tier": "NON_CORE",
+      "short_title": "Money Belt Black 2 straps",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07JFQM94C",
+      "profit_rank": 391,
+      "tier": "NON_CORE",
+      "short_title": "montera backpack, black",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B089XY4397",
+      "profit_rank": 392,
+      "tier": "NON_CORE",
+      "short_title": "MOSS - 3 PCK",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B097S6JLBL",
+      "profit_rank": 393,
+      "tier": "NON_CORE",
+      "short_title": "MOSS - VRTY PCK",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09DQCDBLD",
+      "profit_rank": 394,
+      "tier": "NON_CORE",
+      "short_title": "MOSS BLL SET - WHT PLNTR",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09P21JLNX",
+      "profit_rank": 395,
+      "tier": "NON_CORE",
+      "short_title": "Pet Imprint, Wood",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098GXDHJ4",
+      "profit_rank": 396,
+      "tier": "NON_CORE",
+      "short_title": "PF FT Scrubber Grey, Regular",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098H8RZXZ",
+      "profit_rank": 397,
+      "tier": "NON_CORE",
+      "short_title": "PF Scrubber Blue, Regular",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B091BDCXFG",
+      "profit_rank": 398,
+      "tier": "NON_CORE",
+      "short_title": "PF Scrubber Blue, XL",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07N6M93XJ",
+      "profit_rank": 399,
+      "tier": "NON_CORE",
+      "short_title": "Plant Hook 10in Black, 1 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07JC2K1DP",
+      "profit_rank": 400,
+      "tier": "NON_CORE",
+      "short_title": "Planter Basket w/ Coco 14in, 4 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01F69UKVS",
+      "profit_rank": 401,
+      "tier": "NON_CORE",
+      "short_title": "Plastic Tube Feeder, 4 Ports",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0713X86CW",
+      "profit_rank": 402,
+      "tier": "NON_CORE",
+      "short_title": "Plastic Tube Feeder, 4 Ports, 2 pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07RX8N3PK",
+      "profit_rank": 403,
+      "tier": "NON_CORE",
+      "short_title": "Plastic Tube Feeder, 6 Ports",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07T7N3K6R",
+      "profit_rank": 404,
+      "tier": "NON_CORE",
+      "short_title": "Plastic Tube Feeder, 6 Ports, 2 pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07G3KSXP4",
+      "profit_rank": 405,
+      "tier": "NON_CORE",
+      "short_title": "Pole Hanger 2 Hooks Black, 2 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07G3JFMH4",
+      "profit_rank": 406,
+      "tier": "NON_CORE",
+      "short_title": "Pole Hanger 2 Hooks Black, 4 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07VVSZSYK",
+      "profit_rank": 407,
+      "tier": "NON_CORE",
+      "short_title": "Pole Stabilizer 4 Prongs",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09J5GWY1H",
+      "profit_rank": 408,
+      "tier": "NON_CORE",
+      "short_title": "Reflexology Slipper, Large",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09J5DD1Q4",
+      "profit_rank": 409,
+      "tier": "NON_CORE",
+      "short_title": "Reflexology Slipper, Medium",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09J5H8MGS",
+      "profit_rank": 410,
+      "tier": "NON_CORE",
+      "short_title": "Reflexology Slipper, Small",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07JQSDTVB",
+      "profit_rank": 411,
+      "tier": "NON_CORE",
+      "short_title": "Roll-on Classic Set",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07JFSTCKY",
+      "profit_rank": 412,
+      "tier": "NON_CORE",
+      "short_title": "Roll-on Head Ease",
+      "goja_label": "REG",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08L6WLNTG",
+      "profit_rank": 413,
+      "tier": "NON_CORE",
+      "short_title": "Roll-On Rosemary",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07JR6PMJN",
+      "profit_rank": 414,
+      "tier": "NON_CORE",
+      "short_title": "Roll-on Wellness Set",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07B9LQJHN",
+      "profit_rank": 415,
+      "tier": "NON_CORE",
+      "short_title": "Seraphic Curtain Rod White 72-144in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01E7XQ26Q",
+      "profit_rank": 416,
+      "tier": "NON_CORE",
+      "short_title": "Shepherds Hook 35in Black 10pk",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B019ADJNNC",
+      "profit_rank": 417,
+      "tier": "NON_CORE",
+      "short_title": "Shepherds Hook 35in Black, 4 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B075814351",
+      "profit_rank": 418,
+      "tier": "NON_CORE",
+      "short_title": "Shepherds Hook 65in Black Double Sided, 1 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B013U4RBHC",
+      "profit_rank": 419,
+      "tier": "NON_CORE",
+      "short_title": "Shepherds Hook 65in Black, 1 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B019AG0H4I",
+      "profit_rank": 420,
+      "tier": "NON_CORE",
+      "short_title": "Shepherds Hook 65in Black, 2 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0792NJ9XF",
+      "profit_rank": 421,
+      "tier": "NON_CORE",
+      "short_title": "Shepherds Hook 92in Black, 2 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01EJYMJXI",
+      "profit_rank": 422,
+      "tier": "NON_CORE",
+      "short_title": "S-Hook 3.5in, 20 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09ZX8VHV9",
+      "profit_rank": 423,
+      "tier": "NON_CORE",
+      "short_title": "Shower Steamers - Lavender Scent",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08DHFB2ZQ",
+      "profit_rank": 424,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 100-400 Sony E",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08BHPVZB4",
+      "profit_rank": 425,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 100-400 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08M4DWLLD",
+      "profit_rank": 426,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 105mm DN Sony E",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0FMLCR1DR",
+      "profit_rank": 427,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 12mm Fujifilm X*",
+      "goja_label": "NEW",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0FQWFM2YZ",
+      "profit_rank": 428,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 135mm F1.4 DG Art for Sony E",
+      "goja_label": "NEW",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07Z8BG7S1",
+      "profit_rank": 429,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 14-24 Sony E2",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00THOYRN6",
+      "profit_rank": 430,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 150-600 Canon*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09D8PQDWT",
+      "profit_rank": 431,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 150-600 DN Sony E",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00WUVHM4E",
+      "profit_rank": 432,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 150-600 Nikon",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00THP1A1C",
+      "profit_rank": 433,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 150-600 Nikon*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0CW9WQVFJ",
+      "profit_rank": 434,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 15mm Sony E*",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0B5HL2TFQ",
+      "profit_rank": 435,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 16-28 Sony E",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B081QPDKM9",
+      "profit_rank": 436,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 16mm EF-M",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00DBL09FG",
+      "profit_rank": 437,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 18-35 Nikon*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0FML99YXT",
+      "profit_rank": 438,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 200mm Sony E*",
+      "goja_label": "NEW",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0B8Z5582N",
+      "profit_rank": 439,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 20mm DN Sony E*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0DNLBDKFG",
+      "profit_rank": 440,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 23mm Canon RF*",
+      "goja_label": "REG",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B072W9YR6T",
+      "profit_rank": 441,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 24-70 Nikon*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B081L5HJBP",
+      "profit_rank": 442,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 24-70 Sony E*",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0D5YRRDCC",
+      "profit_rank": 443,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 28-45 Sony E*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0FDL9X7WQ",
+      "profit_rank": 444,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 300-600 Sony E*",
+      "goja_label": "REG",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09T6N7HRT",
+      "profit_rank": 445,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 30mm Fujifilm X*",
+      "goja_label": "REG",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01C3SCKT0",
+      "profit_rank": 446,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 30mm M43*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09691G2H9",
+      "profit_rank": 447,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 35mm DN Sony E",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0CV65W1J1",
+      "profit_rank": 448,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 500mm Sony E*",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0CZ47BCW1",
+      "profit_rank": 449,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 50mm 1.2 Sony E*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00JPL7CK6",
+      "profit_rank": 450,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 50mm Canon*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0DNKF79MC",
+      "profit_rank": 451,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 56mm Canon RF*",
+      "goja_label": "REG",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07YM1LHNJ",
+      "profit_rank": 452,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 56mm EF-M*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07KSFNG5H",
+      "profit_rank": 453,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 56mm Sony E",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0BS877219",
+      "profit_rank": 454,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 60-600 Sony E*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07MKP4FM9",
+      "profit_rank": 455,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 70-200 S Canon",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01M0UO0HX",
+      "profit_rank": 456,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 85mm Canon*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08HBWF65K",
+      "profit_rank": 457,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 85mm DN Sony E",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00CBQ5YOS",
+      "profit_rank": 458,
+      "tier": "NON_CORE",
+      "short_title": "Sigma Usb Dock Canon*",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098R5QZTX",
+      "profit_rank": 459,
+      "tier": "NON_CORE",
+      "short_title": "Snow Cover & Ice Scraper Kit",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0973FG97K",
+      "profit_rank": 460,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 150-500 Sony E*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01LZE9V2R",
+      "profit_rank": 461,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 150-600 Canon",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01LNSAYJ4",
+      "profit_rank": 462,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 150-600 Canon*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07VKPW1V4",
+      "profit_rank": 463,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 17-28 Sony E",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0FLSMPR1S",
+      "profit_rank": 464,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 18-300 Canon R*",
+      "goja_label": "NEW",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B075TXGRP7",
+      "profit_rank": 465,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 24-70 Canon*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0DFZV8VMJ",
+      "profit_rank": 466,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 28-300mm Sony E*",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B09HY8CHYQ",
+      "profit_rank": 467,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 35-150 Sony E",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0D8PS4BX5",
+      "profit_rank": 468,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 50-300 Sony E*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B0BBWMH659",
+      "profit_rank": 469,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 50-400mm Sony E*",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B06WP5F2HK",
+      "profit_rank": 470,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 70-200 Canon*",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B06X6GQPWL",
+      "profit_rank": 471,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 70-200 Nikon*",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07B894YSG",
+      "profit_rank": 472,
+      "tier": "NON_CORE",
+      "short_title": "Tamron 70-210 Canon*",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01GEBINUC",
+      "profit_rank": 473,
+      "tier": "NON_CORE",
+      "short_title": "TAMRON, TAP-IN CONSOLE FOR CANON (TAP-01C)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01GEBINWK",
+      "profit_rank": 474,
+      "tier": "NON_CORE",
+      "short_title": "TAMRON, TAP-IN CONSOLE FOR NIKON (TAP-01N)",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07NS164YX",
+      "profit_rank": 475,
+      "tier": "NON_CORE",
+      "short_title": "Umbrella Black",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01M23TET5",
+      "profit_rank": 476,
+      "tier": "NON_CORE",
+      "short_title": "Vinyl Coated Hook 2.5\", White, 12 Pack",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07GZ3LHMK",
+      "profit_rank": 477,
+      "tier": "NON_CORE",
+      "short_title": "Wheel Brush",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01MECM153",
+      "profit_rank": 478,
+      "tier": "NON_CORE",
+      "short_title": "Window Bird Feeder, Rectangular",
+      "goja_label": "LIQ",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07ZS4DHBT",
+      "profit_rank": 479,
+      "tier": "NON_CORE",
+      "short_title": "Wood Bird House Pentagon",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B07ZS4F1DG",
+      "profit_rank": 480,
+      "tier": "NON_CORE",
+      "short_title": "Wood Bird House, Rectangular",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B076VWMTZR",
+      "profit_rank": 481,
+      "tier": "NON_CORE",
+      "short_title": "Wooden Box 6 x 6in",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B01HHM4J7I",
+      "profit_rank": 482,
+      "tier": "NON_CORE",
+      "short_title": "XL 3 Pack Towel",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B098H8F5BH",
+      "profit_rank": 483,
+      "tier": "NON_CORE",
+      "short_title": "XL Log Carrier / Black",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B011B25FLO",
+      "profit_rank": 484,
+      "tier": "NON_CORE",
+      "short_title": "XL Single Mitt",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B08LLFYVBZ",
+      "profit_rank": 485,
+      "tier": "NON_CORE",
+      "short_title": "XXL Single Mitt",
+      "goja_label": "DIS",
+      "actual_cm": 0.0
+    },
+    {
+      "asin": "B00DBL0NLQ",
+      "profit_rank": 486,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 18-35 Canon*",
+      "goja_label": "REG",
+      "actual_cm": -7.23
+    },
+    {
+      "asin": "B08FHTV4DB",
+      "profit_rank": 487,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 85mm DN Sony E*",
+      "goja_label": "REG",
+      "actual_cm": -78.56
+    },
+    {
+      "asin": "B07QF5J19H",
+      "profit_rank": 488,
+      "tier": "NON_CORE",
+      "short_title": "14 Pack w/o pot",
+      "goja_label": "REG",
+      "actual_cm": -115.66
+    },
+    {
+      "asin": "B07WG94N37",
+      "profit_rank": 489,
+      "tier": "NON_CORE",
+      "short_title": "Sigma 18-35 Canon",
+      "goja_label": "REG",
+      "actual_cm": -122.13
+    },
+    {
+      "asin": "B07RTBKKKB",
+      "profit_rank": 490,
+      "tier": "NON_CORE",
+      "short_title": "AP 305C Flash",
+      "goja_label": "REG",
+      "actual_cm": -130.51
+    },
+    {
+      "asin": "B098KKQHGP",
+      "profit_rank": 491,
+      "tier": "NON_CORE",
+      "short_title": "AP TV Spray Cleaner 16oz",
+      "goja_label": "POT",
+      "actual_cm": -241.18
+    },
+    {
+      "asin": "B0DRDLJSVV",
+      "profit_rank": 492,
+      "tier": "NON_CORE",
+      "short_title": "2oz Organic Castor Oil",
+      "goja_label": "REG",
+      "actual_cm": -262.82
+    },
+    {
+      "asin": "B0CHN32L1H",
+      "profit_rank": 493,
+      "tier": "NON_CORE",
+      "short_title": "MF Glasses Cleaning Kit",
+      "goja_label": "POT",
+      "actual_cm": -267.84
+    },
+    {
+      "asin": "B09JQQ8SM5",
+      "profit_rank": 494,
+      "tier": "NON_CORE",
+      "short_title": "MF Lens Cleaning Kit",
+      "goja_label": "DIS",
+      "actual_cm": -570.72
+    },
+    {
+      "asin": "B07JBL8P6Q",
+      "profit_rank": 495,
+      "tier": "NON_CORE",
+      "short_title": "Metal Tube Feeder 6 Port",
+      "goja_label": "REG",
+      "actual_cm": -617.32
+    },
+    {
+      "asin": "B01N6WEKDF",
+      "profit_rank": 496,
+      "tier": "NON_CORE",
+      "short_title": "AP 8mm Lens Canon",
+      "goja_label": "REG",
+      "actual_cm": -652.67
+    },
+    {
+      "asin": "B0F9HL33NH",
+      "profit_rank": 497,
+      "tier": "NON_CORE",
+      "short_title": "Self Care Set",
+      "goja_label": "VIT",
+      "actual_cm": -1137.27
+    },
+    {
+      "asin": "B09TCK15D7",
+      "profit_rank": 498,
+      "tier": "NON_CORE",
+      "short_title": "Oven Thermometer",
+      "goja_label": "REG",
+      "actual_cm": -1137.85
+    },
+    {
+      "asin": "B0DRDQ7VPW",
+      "profit_rank": 499,
+      "tier": "NON_CORE",
+      "short_title": "16oz Organic Castor Oil",
+      "goja_label": "REG",
+      "actual_cm": -3576.99
+    },
+    {
+      "asin": "B0DFZNWVFZ",
+      "profit_rank": 500,
+      "tier": "NON_CORE",
+      "short_title": "Probe Thermometer",
+      "goja_label": "REG",
+      "actual_cm": -3912.37
+    },
+    {
+      "asin": "B0CKG79649",
+      "profit_rank": 501,
+      "tier": "NON_CORE",
+      "short_title": "Metal Tube Feeder 6 Port Copper",
+      "goja_label": "REG",
+      "actual_cm": -4314.1
+    },
+    {
+      "asin": "B099GCSSM1",
+      "profit_rank": 502,
+      "tier": "NON_CORE",
+      "short_title": "MF Household 12pk",
+      "goja_label": "REG",
+      "actual_cm": -8146.34
+    },
+    {
+      "asin": "B0F6F4W5JW",
+      "profit_rank": 503,
+      "tier": "NON_CORE",
+      "short_title": "Red Thermometer SINGLE BATTERY",
+      "goja_label": "NEW",
+      "actual_cm": -34044.25
+    }
+  ]
+}
